@@ -1,0 +1,26 @@
+<Stats deaths="24" kills="3" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="2" >
+    </E>
+    <E key="NULL | $damage_explosion" value="5" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="8" >
+    </E>
+    <E key="player_rng_items | $damage_ice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="3" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="sniper" value="3" >
+    </E>
+  </kill_map>
+</Stats>

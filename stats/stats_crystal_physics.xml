@@ -1,0 +1,26 @@
+<Stats deaths="19" kills="11" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | physics body damaged" value="4" >
+    </E>
+    <E key="player | $damage_drill" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="5" >
+    </E>
+    <E key="player | $damage_projectile" value="7" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="longleg" value="1" >
+    </E>
+    <E key="polyorb" value="1" >
+    </E>
+    <E key="tentacler" value="4" >
+    </E>
+    <E key="tentacler_small" value="4" >
+    </E>
+    <E key="wizard_neutral" value="1" >
+    </E>
+  </kill_map>
+</Stats>

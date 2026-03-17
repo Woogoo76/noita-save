@@ -1,0 +1,44 @@
+<Stats deaths="32" kills="8" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | damage from material: Cursed rock" value="1" >
+    </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="phantom_b | $damage_melee" value="1" >
+    </E>
+    <E key="plague_rats_rat | $damage_melee" value="2" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="15" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
+    </E>
+    <E key="tentacler | $damage_melee" value="1" >
+    </E>
+    <E key="wizard_hearty | $damage_projectile" value="3" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="1" >
+    </E>
+    <E key="polyorb" value="1" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="scorpion" value="2" >
+    </E>
+    <E key="skullrat" value="1" >
+    </E>
+    <E key="tentacler_small" value="2" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,0 +1,50 @@
+<Stats deaths="46" kills="20" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="2" >
+    </E>
+    <E key="NULL | $damage_explosion" value="2" >
+    </E>
+    <E key="NULL | $damage_fire" value="3" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="crystal_physics | $damage_projectile" value="1" >
+    </E>
+    <E key="enlightened_alchemist | $damage_explosion" value="3" >
+    </E>
+    <E key="enlightened_alchemist | $damage_projectile" value="1" >
+    </E>
+    <E key="lasergun | $damage_projectile" value="2" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="20" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="4" >
+    </E>
+    <E key="sniper | $damage_projectile" value="2" >
+    </E>
+    <E key="wizard_returner | $damage_projectile" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="blob" value="1" >
+    </E>
+    <E key="mimic_physics" value="1" >
+    </E>
+    <E key="rat" value="10" >
+    </E>
+    <E key="scavenger_grenade" value="2" >
+    </E>
+    <E key="scorpion" value="4" >
+    </E>
+    <E key="shotgunner" value="1" >
+    </E>
+    <E key="tentacler" value="1" >
+    </E>
+  </kill_map>
+</Stats>

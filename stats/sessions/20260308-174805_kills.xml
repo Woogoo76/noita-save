@@ -1,0 +1,68 @@
+<Stats deaths="1" kills="85" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="orb_green | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="6" >
+    </E>
+    <E key="arrowtrap_left" value="1" >
+    </E>
+    <E key="barfer" value="1" >
+    </E>
+    <E key="bigzombie" value="1" >
+    </E>
+    <E key="bigzombiehead" value="2" >
+    </E>
+    <E key="bigzombietorso" value="2" >
+    </E>
+    <E key="blob" value="2" >
+    </E>
+    <E key="drone_lasership" value="3" >
+    </E>
+    <E key="enlightened_alchemist" value="1" >
+    </E>
+    <E key="failed_alchemist_b" value="1" >
+    </E>
+    <E key="failed_alchemist_orb" value="1" >
+    </E>
+    <E key="firetrap_left" value="3" >
+    </E>
+    <E key="firetrap_right" value="1" >
+    </E>
+    <E key="ghost_crystal" value="1" >
+    </E>
+    <E key="healerdrone_physics" value="1" >
+    </E>
+    <E key="longleg" value="8" >
+    </E>
+    <E key="mine_scavenger" value="1" >
+    </E>
+    <E key="miniblob" value="10" >
+    </E>
+    <E key="phantom_b" value="3" >
+    </E>
+    <E key="roboguard" value="2" >
+    </E>
+    <E key="scavenger_mine" value="2" >
+    </E>
+    <E key="skullfly" value="4" >
+    </E>
+    <E key="skullrat" value="13" >
+    </E>
+    <E key="spittrap_right" value="1" >
+    </E>
+    <E key="tentacler" value="5" >
+    </E>
+    <E key="tentacler_small" value="3" >
+    </E>
+    <E key="thundermage" value="2" >
+    </E>
+    <E key="wizard_hearty" value="1" >
+    </E>
+    <E key="wizard_swapper" value="2" >
+    </E>
+    <E key="wizard_twitchy" value="1" >
+    </E>
+  </kill_map>
+</Stats>

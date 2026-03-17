@@ -1,0 +1,56 @@
+<Stats deaths="93" kills="8" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="8" >
+    </E>
+    <E key="NULL | $damage_fire" value="24" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="2" >
+    </E>
+    <E key="NULL | damage from material: Poison" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="2" >
+    </E>
+    <E key="fly | $damage_melee" value="2" >
+    </E>
+    <E key="lukki_dark | $damage_curse" value="14" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_ice" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="24" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_melee" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="1" >
+    </E>
+    <E key="scavenger_poison | $damage_projectile" value="2" >
+    </E>
+    <E key="shooterflower | $damage_projectile" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="duck" value="1" >
+    </E>
+    <E key="fly" value="1" >
+    </E>
+    <E key="rat" value="2" >
+    </E>
+    <E key="sheep" value="1" >
+    </E>
+    <E key="sheep_bat" value="1" >
+    </E>
+    <E key="zombie" value="2" >
+    </E>
+  </kill_map>
+</Stats>

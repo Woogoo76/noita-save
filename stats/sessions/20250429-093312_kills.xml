@@ -1,0 +1,82 @@
+<Stats deaths="1" kills="157" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="thundermage | $damage_electricity" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter_weak" value="1" >
+    </E>
+    <E key="acidshot" value="2" >
+    </E>
+    <E key="ant" value="3" >
+    </E>
+    <E key="bat" value="3" >
+    </E>
+    <E key="bigbat" value="1" >
+    </E>
+    <E key="blob" value="7" >
+    </E>
+    <E key="drone_physics" value="1" >
+    </E>
+    <E key="firebug" value="4" >
+    </E>
+    <E key="firemage_weak" value="2" >
+    </E>
+    <E key="fly" value="1" >
+    </E>
+    <E key="frog" value="3" >
+    </E>
+    <E key="giantshooter" value="1" >
+    </E>
+    <E key="glue" value="2" >
+    </E>
+    <E key="goblin_bomb" value="2" >
+    </E>
+    <E key="iceskull" value="2" >
+    </E>
+    <E key="longleg" value="10" >
+    </E>
+    <E key="miner" value="2" >
+    </E>
+    <E key="miner_weak" value="5" >
+    </E>
+    <E key="miniblob" value="40" >
+    </E>
+    <E key="necromancer_shop" value="1" >
+    </E>
+    <E key="playerghost" value="1" >
+    </E>
+    <E key="potion" value="2" >
+    </E>
+    <E key="rat" value="3" >
+    </E>
+    <E key="scavenger_glue" value="4" >
+    </E>
+    <E key="scavenger_grenade" value="3" >
+    </E>
+    <E key="scavenger_invis" value="2" >
+    </E>
+    <E key="scavenger_smg" value="2" >
+    </E>
+    <E key="shotgunner" value="5" >
+    </E>
+    <E key="shotgunner_weak" value="4" >
+    </E>
+    <E key="slimeshooter" value="9" >
+    </E>
+    <E key="slimeshooter_weak" value="9" >
+    </E>
+    <E key="tank_rocket" value="1" >
+    </E>
+    <E key="tentacler" value="3" >
+    </E>
+    <E key="tentacler_small" value="1" >
+    </E>
+    <E key="wizard_tele" value="1" >
+    </E>
+    <E key="zombie" value="3" >
+    </E>
+    <E key="zombie_weak" value="11" >
+    </E>
+  </kill_map>
+</Stats>

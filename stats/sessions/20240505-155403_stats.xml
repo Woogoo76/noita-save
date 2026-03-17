@@ -1,0 +1,16 @@
+<Stats BUILD_NAME="Noita-Build-Apr 30 2024-14:49:50" >
+  <stats biomes_visited_with_wands="3" damage_taken="6.92733" dead="1" death_count="0" death_pos.x="-133.837" death_pos.y="1609" enemies_killed="15" gold="95" gold_all="175" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="8" kicks="0" killed_by="Minä | slice" killed_by_extra="" places_visited="3" playtime="446.033" playtime_str="0:07:26" projectiles_shot="127" streaks="0" teleports="0" wands_edited="2" world_seed="650255314" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="2" damage_taken="1.42733" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="12" gold="75" gold_all="155" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="8" kicks="0" killed_by="" killed_by_extra="" places_visited="2" playtime="416.033" playtime_str="0:06:56" projectiles_shot="108" streaks="0" teleports="0" wands_edited="2" world_seed="650255314" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

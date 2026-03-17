@@ -1,0 +1,82 @@
+<Stats deaths="1" kills="272" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="necromancer_super | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter_weak" value="1" >
+    </E>
+    <E key="acidshot" value="1" >
+    </E>
+    <E key="bat" value="5" >
+    </E>
+    <E key="bigfirebug" value="2" >
+    </E>
+    <E key="cocktail" value="1" >
+    </E>
+    <E key="drone_lasership" value="13" >
+    </E>
+    <E key="firebug" value="10" >
+    </E>
+    <E key="firebugnest" value="1" >
+    </E>
+    <E key="fireskull" value="1" >
+    </E>
+    <E key="fish" value="1" >
+    </E>
+    <E key="goblin_bomb" value="3" >
+    </E>
+    <E key="iceskull" value="7" >
+    </E>
+    <E key="longleg" value="20" >
+    </E>
+    <E key="miner" value="9" >
+    </E>
+    <E key="miner_fire" value="1" >
+    </E>
+    <E key="miner_weak" value="8" >
+    </E>
+    <E key="monk" value="7" >
+    </E>
+    <E key="rat" value="14" >
+    </E>
+    <E key="scavenger_grenade" value="37" >
+    </E>
+    <E key="scavenger_heal" value="6" >
+    </E>
+    <E key="scavenger_leader" value="1" >
+    </E>
+    <E key="scavenger_smg" value="43" >
+    </E>
+    <E key="sheep" value="1" >
+    </E>
+    <E key="sheep_fly" value="1" >
+    </E>
+    <E key="shotgunner" value="23" >
+    </E>
+    <E key="shotgunner_weak" value="2" >
+    </E>
+    <E key="slimeshooter" value="6" >
+    </E>
+    <E key="slimeshooter_weak" value="2" >
+    </E>
+    <E key="sniper" value="14" >
+    </E>
+    <E key="tank" value="7" >
+    </E>
+    <E key="tank_rocket" value="2" >
+    </E>
+    <E key="tank_super" value="1" >
+    </E>
+    <E key="thundermage" value="3" >
+    </E>
+    <E key="turret_left" value="2" >
+    </E>
+    <E key="turret_right" value="1" >
+    </E>
+    <E key="worm_big" value="1" >
+    </E>
+    <E key="zombie_weak" value="14" >
+    </E>
+  </kill_map>
+</Stats>

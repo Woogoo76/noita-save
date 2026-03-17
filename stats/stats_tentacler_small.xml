@@ -1,0 +1,128 @@
+<Stats deaths="340" kills="67" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="4" >
+    </E>
+    <E key="NULL | $damage_electricity" value="13" >
+    </E>
+    <E key="NULL | $damage_explosion" value="62" >
+    </E>
+    <E key="NULL | $damage_fire" value="5" >
+    </E>
+    <E key="NULL | $damage_holy" value="1" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="NULL | damage from material: Cursed rock" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="10" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="2" >
+    </E>
+    <E key="NULL | damage from material: lava" value="2" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="23" >
+    </E>
+    <E key="ant | $damage_melee" value="1" >
+    </E>
+    <E key="chest_mimic | $damage_melee" value="1" >
+    </E>
+    <E key="crystal_physics | $damage_projectile" value="4" >
+    </E>
+    <E key="firebug | $damage_melee" value="2" >
+    </E>
+    <E key="fly | $damage_melee" value="1" >
+    </E>
+    <E key="maggot | $damage_explosion" value="2" >
+    </E>
+    <E key="necromancer_super | $damage_projectile" value="1" >
+    </E>
+    <E key="phantom_a | $damage_melee" value="1" >
+    </E>
+    <E key="phantom_a | $damage_projectile" value="1" >
+    </E>
+    <E key="phantom_b | $damage_projectile" value="1" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="9" >
+    </E>
+    <E key="player | $damage_fire" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="110" >
+    </E>
+    <E key="player | $damage_slice" value="7" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_ice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="16" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="1" >
+    </E>
+    <E key="rat | $damage_melee" value="5" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="1" >
+    </E>
+    <E key="shotgunner | $damage_melee" value="1" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="2" >
+    </E>
+    <E key="skullrat | $damage_melee" value="6" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_projectile" value="1" >
+    </E>
+    <E key="sniper | $damage_projectile" value="3" >
+    </E>
+    <E key="tank | $damage_projectile" value="1" >
+    </E>
+    <E key="tentacler | $damage_melee" value="14" >
+    </E>
+    <E key="thundermage | $damage_electricity" value="1" >
+    </E>
+    <E key="thundermage | $damage_explosion" value="1" >
+    </E>
+    <E key="thundermage | $damage_melee" value="1" >
+    </E>
+    <E key="turret_right | $damage_projectile" value="1" >
+    </E>
+    <E key="wand_ghost | $damage_projectile" value="1" >
+    </E>
+    <E key="wizard_swapper | $damage_projectile" value="1" >
+    </E>
+    <E key="wizard_tele | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+    <E key="worm_skull | worm bite" value="3" >
+    </E>
+    <E key="zombie | $damage_melee" value="7" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="ant" value="2" >
+    </E>
+    <E key="fungus" value="3" >
+    </E>
+    <E key="rat" value="44" >
+    </E>
+    <E key="scorpion" value="5" >
+    </E>
+    <E key="sheep" value="1" >
+    </E>
+    <E key="skullfly" value="1" >
+    </E>
+    <E key="skullrat" value="3" >
+    </E>
+    <E key="wizard_swapper" value="1" >
+    </E>
+    <E key="wraith_glowing" value="1" >
+    </E>
+    <E key="zombie" value="6" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,0 +1,20 @@
+<Stats deaths="8" kills="16" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_kick" value="1" >
+    </E>
+    <E key="player | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="sheep" value="16" >
+    </E>
+  </kill_map>
+</Stats>

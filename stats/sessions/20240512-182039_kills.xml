@@ -1,0 +1,82 @@
+<Stats deaths="1" kills="199" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="3" >
+    </E>
+    <E key="acidshooter_weak" value="2" >
+    </E>
+    <E key="acidshot" value="3" >
+    </E>
+    <E key="alchemist" value="3" >
+    </E>
+    <E key="ant" value="2" >
+    </E>
+    <E key="bat" value="9" >
+    </E>
+    <E key="bigbat" value="1" >
+    </E>
+    <E key="blob" value="6" >
+    </E>
+    <E key="confusespirit" value="1" >
+    </E>
+    <E key="firebug" value="13" >
+    </E>
+    <E key="firebugnest" value="1" >
+    </E>
+    <E key="firemage_weak" value="3" >
+    </E>
+    <E key="fish_large" value="1" >
+    </E>
+    <E key="fungus" value="5" >
+    </E>
+    <E key="giantshooter" value="1" >
+    </E>
+    <E key="longleg" value="13" >
+    </E>
+    <E key="miner_weak" value="11" >
+    </E>
+    <E key="miniblob" value="35" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="rat" value="5" >
+    </E>
+    <E key="roboguard" value="1" >
+    </E>
+    <E key="scavenger_grenade" value="11" >
+    </E>
+    <E key="scavenger_invis" value="5" >
+    </E>
+    <E key="scavenger_leader" value="1" >
+    </E>
+    <E key="scavenger_smg" value="3" >
+    </E>
+    <E key="shotgunner" value="2" >
+    </E>
+    <E key="shotgunner_weak" value="3" >
+    </E>
+    <E key="slimeshooter" value="7" >
+    </E>
+    <E key="slimeshooter_weak" value="3" >
+    </E>
+    <E key="sniper" value="3" >
+    </E>
+    <E key="tentacler" value="9" >
+    </E>
+    <E key="tentacler_small" value="5" >
+    </E>
+    <E key="wizard_dark" value="1" >
+    </E>
+    <E key="wizard_swapper" value="1" >
+    </E>
+    <E key="wizard_tele" value="2" >
+    </E>
+    <E key="zombie" value="7" >
+    </E>
+    <E key="zombie_weak" value="16" >
+    </E>
+  </kill_map>
+</Stats>

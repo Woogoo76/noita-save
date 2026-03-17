@@ -1,0 +1,22 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="6" damage_taken="19.6975" dead="1" death_count="0" death_pos.x="623.418" death_pos.y="5429.31" enemies_killed="114" gold="1911" gold_all="6821" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="21" kicks="25" killed_by=" | explosion" killed_by_extra="" places_visited="6" playtime="2915.9" playtime_str="0:48:35" projectiles_shot="5962" streaks="0" teleports="0" wands_edited="9" world_seed="1646144051" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="5" damage_taken="10.7521" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="101" gold="1331" gold_all="6241" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="20" kicks="23" killed_by="" killed_by_extra="" places_visited="5" playtime="2745.83" playtime_str="0:45:45" projectiles_shot="5634" streaks="0" teleports="0" wands_edited="9" world_seed="1646144051" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_snowcastle" value="1" >
+    </E>
+    <E key="$biome_snowcave" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

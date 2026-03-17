@@ -1,0 +1,102 @@
+<Stats deaths="463" kills="165" player_kills="3" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="7" >
+    </E>
+    <E key="NULL | $damage_explosion" value="30" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="16" >
+    </E>
+    <E key="NULL | $damage_water" value="172" >
+    </E>
+    <E key="NULL | damage from material: Water" value="78" >
+    </E>
+    <E key="NULL | damage from material: acid" value="6" >
+    </E>
+    <E key="NULL | damage from material: brine" value="1" >
+    </E>
+    <E key="NULL | damage from material: mud" value="2" >
+    </E>
+    <E key="acidshooter_weak | $damage_projectile" value="1" >
+    </E>
+    <E key="basebot_soldier | $damage_radioactive" value="1" >
+    </E>
+    <E key="blob | $damage_melee" value="1" >
+    </E>
+    <E key="miner_weak | $damage_explosion" value="1" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="15" >
+    </E>
+    <E key="player | $damage_kick" value="6" >
+    </E>
+    <E key="player | $damage_projectile" value="93" >
+    </E>
+    <E key="player | $damage_slice" value="12" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="7" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="2" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter_weak | $damage_explosion" value="1" >
+    </E>
+    <E key="slimeshooter_weak | $damage_projectile" value="2" >
+    </E>
+    <E key="worm | worm bite" value="4" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="blob" value="1" >
+    </E>
+    <E key="firebug" value="3" >
+    </E>
+    <E key="fireskull" value="3" >
+    </E>
+    <E key="frog" value="1" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="giantshooter_weak" value="2" >
+    </E>
+    <E key="longleg" value="17" >
+    </E>
+    <E key="mine" value="1" >
+    </E>
+    <E key="miner_fire" value="4" >
+    </E>
+    <E key="miner_weak" value="34" >
+    </E>
+    <E key="miniblob" value="2" >
+    </E>
+    <E key="player" value="3" >
+    </E>
+    <E key="pollen" value="1" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="sheep_fly" value="1" >
+    </E>
+    <E key="shotgunner_weak" value="17" >
+    </E>
+    <E key="slime" value="1" >
+    </E>
+    <E key="slimeshooter" value="1" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
+    </E>
+    <E key="slimeshooter_weak" value="11" >
+    </E>
+    <E key="tnt" value="4" >
+    </E>
+    <E key="zombie" value="9" >
+    </E>
+    <E key="zombie_weak" value="46" >
+    </E>
+  </kill_map>
+</Stats>

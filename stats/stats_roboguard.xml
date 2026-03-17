@@ -1,0 +1,108 @@
+<Stats deaths="128" kills="129" player_kills="1" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="11" >
+    </E>
+    <E key="NULL | $damage_explosion" value="40" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="5" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="3" >
+    </E>
+    <E key="NULL | damage from material: concentrated mana" value="1" >
+    </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="ant | $damage_melee" value="1" >
+    </E>
+    <E key="bigzombietorso | $damage_explosion" value="1" >
+    </E>
+    <E key="maggot | $damage_explosion" value="1" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="plague_rats_rat | $damage_melee" value="1" >
+    </E>
+    <E key="player | $damage_drill" value="2" >
+    </E>
+    <E key="player | $damage_electricity" value="2" >
+    </E>
+    <E key="player | $damage_explosion" value="16" >
+    </E>
+    <E key="player | $damage_projectile" value="25" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="9" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="1" >
+    </E>
+    <E key="thunderskull | $damage_electricity" value="1" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshot" value="1" >
+    </E>
+    <E key="alchemist" value="1" >
+    </E>
+    <E key="ant" value="2" >
+    </E>
+    <E key="bat" value="2" >
+    </E>
+    <E key="blob" value="8" >
+    </E>
+    <E key="bomb" value="1" >
+    </E>
+    <E key="fly" value="5" >
+    </E>
+    <E key="frog" value="3" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="fungus" value="1" >
+    </E>
+    <E key="glue" value="1" >
+    </E>
+    <E key="longleg" value="5" >
+    </E>
+    <E key="miniblob" value="17" >
+    </E>
+    <E key="pebble_player_physics" value="1" >
+    </E>
+    <E key="plague_rats_rat" value="3" >
+    </E>
+    <E key="player" value="1" >
+    </E>
+    <E key="pollen" value="1" >
+    </E>
+    <E key="potion" value="2" >
+    </E>
+    <E key="rat" value="55" >
+    </E>
+    <E key="roboguard" value="1" >
+    </E>
+    <E key="scavenger_glue" value="1" >
+    </E>
+    <E key="shooterflower" value="1" >
+    </E>
+    <E key="slimeshooter" value="2" >
+    </E>
+    <E key="tentacler" value="2" >
+    </E>
+    <E key="tentacler_small" value="1" >
+    </E>
+    <E key="thunderskull" value="3" >
+    </E>
+    <E key="wizard_dark" value="1" >
+    </E>
+    <E key="worm" value="1" >
+    </E>
+    <E key="zombie" value="5" >
+    </E>
+  </kill_map>
+</Stats>

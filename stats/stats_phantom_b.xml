@@ -1,0 +1,40 @@
+<Stats deaths="42" kills="6" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_explosion" value="2" >
+    </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="black_hole_big | " value="1" >
+    </E>
+    <E key="orb_green | $damage_projectile" value="1" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="3" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="1" >
+    </E>
+    <E key="plague_rats_rat | $damage_melee" value="4" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="25" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="necromancer" value="1" >
+    </E>
+    <E key="phantom_a" value="1" >
+    </E>
+    <E key="scorpion" value="1" >
+    </E>
+    <E key="skullrat" value="1" >
+    </E>
+    <E key="sniper" value="1" >
+    </E>
+    <E key="tentacler_small" value="1" >
+    </E>
+  </kill_map>
+</Stats>

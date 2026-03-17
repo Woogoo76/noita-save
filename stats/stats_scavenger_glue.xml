@@ -1,0 +1,94 @@
+<Stats deaths="229" kills="88" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="23" >
+    </E>
+    <E key="NULL | $damage_fire" value="11" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="10" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="3" >
+    </E>
+    <E key="NULL | damage from material: freezing liquid" value="5" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="9" >
+    </E>
+    <E key="bigzombie | $damage_explosion" value="1" >
+    </E>
+    <E key="bigzombie | $damage_melee" value="2" >
+    </E>
+    <E key="blob | $damage_melee" value="1" >
+    </E>
+    <E key="iceskull | $damage_explosion" value="3" >
+    </E>
+    <E key="iceskull | $damage_ice" value="6" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="10" >
+    </E>
+    <E key="player | $damage_fire" value="1" >
+    </E>
+    <E key="player | $damage_ice" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="91" >
+    </E>
+    <E key="player | $damage_slice" value="4" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_ice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_kick" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="22" >
+    </E>
+    <E key="rat | $damage_melee" value="1" >
+    </E>
+    <E key="roboguard | $damage_melee" value="1" >
+    </E>
+    <E key="scavenger_glue | $damage_explosion" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="2" >
+    </E>
+    <E key="sniper | $damage_projectile" value="1" >
+    </E>
+    <E key="thunderskull | $damage_melee" value="1" >
+    </E>
+    <E key="worm | worm bite" value="3" >
+    </E>
+    <E key="worm_big | worm bite" value="6" >
+    </E>
+    <E key="worm_tiny | worm bite" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bigzombietorso" value="2" >
+    </E>
+    <E key="glue" value="2" >
+    </E>
+    <E key="iceskull" value="1" >
+    </E>
+    <E key="lasershooter" value="1" >
+    </E>
+    <E key="miniblob" value="6" >
+    </E>
+    <E key="pebble_player_physics" value="1" >
+    </E>
+    <E key="pollen" value="2" >
+    </E>
+    <E key="rat" value="67" >
+    </E>
+    <E key="scavenger_glue" value="1" >
+    </E>
+    <E key="sheep" value="1" >
+    </E>
+    <E key="slimeshooter" value="2" >
+    </E>
+    <E key="worm_tiny" value="2" >
+    </E>
+  </kill_map>
+</Stats>

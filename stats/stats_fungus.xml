@@ -1,0 +1,88 @@
+<Stats deaths="542" kills="9" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="5" >
+    </E>
+    <E key="NULL | $damage_explosion" value="258" >
+    </E>
+    <E key="NULL | $damage_fire" value="105" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="10" >
+    </E>
+    <E key="NULL | damage from material: acid" value="4" >
+    </E>
+    <E key="NULL | damage from material: freezing liquid" value="1" >
+    </E>
+    <E key="NULL | damage from material: lava" value="3" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="26" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="2" >
+    </E>
+    <E key="bigbat | $damage_melee" value="1" >
+    </E>
+    <E key="bigfirebug | $damage_fire" value="3" >
+    </E>
+    <E key="lukki_dark | $damage_curse" value="3" >
+    </E>
+    <E key="mist_slime | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="necromancer_shop | $damage_explosion" value="7" >
+    </E>
+    <E key="necromancer_shop | $damage_projectile" value="4" >
+    </E>
+    <E key="player | $damage_explosion" value="11" >
+    </E>
+    <E key="player | $damage_fire" value="3" >
+    </E>
+    <E key="player | $damage_projectile" value="58" >
+    </E>
+    <E key="player | $damage_slice" value="6" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_ice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="9" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="1" >
+    </E>
+    <E key="playerghost | $damage_explosion" value="1" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="1" >
+    </E>
+    <E key="scavenger_invis | $damage_projectile" value="1" >
+    </E>
+    <E key="shotgunner_weak | $damage_melee" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="2" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_projectile" value="1" >
+    </E>
+    <E key="tentacler | $damage_melee" value="1" >
+    </E>
+    <E key="tentacler_small | $damage_melee" value="3" >
+    </E>
+    <E key="wizard_swapper | $damage_explosion" value="1" >
+    </E>
+    <E key="wizard_swapper | $damage_projectile" value="2" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+    <E key="zombie | $damage_melee" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="frog" value="1" >
+    </E>
+    <E key="rat" value="5" >
+    </E>
+    <E key="slimeshooter" value="1" >
+    </E>
+    <E key="zombie_weak" value="2" >
+    </E>
+  </kill_map>
+</Stats>

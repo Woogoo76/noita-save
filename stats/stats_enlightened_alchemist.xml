@@ -1,0 +1,34 @@
+<Stats deaths="32" kills="18" player_kills="1" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_fire" value="1" >
+    </E>
+    <E key="lasergun | $damage_projectile" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="20" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="8" >
+    </E>
+    <E key="statue | $damage_melee" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="lasergun" value="5" >
+    </E>
+    <E key="physics_torch_stand" value="1" >
+    </E>
+    <E key="player" value="1" >
+    </E>
+    <E key="rat" value="3" >
+    </E>
+    <E key="scorpion" value="2" >
+    </E>
+    <E key="shaman" value="1" >
+    </E>
+    <E key="sniper" value="1" >
+    </E>
+    <E key="wizard_neutral" value="4" >
+    </E>
+  </kill_map>
+</Stats>

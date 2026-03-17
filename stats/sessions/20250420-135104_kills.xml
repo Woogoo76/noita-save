@@ -1,0 +1,270 @@
+<Stats deaths="1" kills="1289" player_kills="1" player_projectile_count="0" >
+  <death_map>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="13" >
+    </E>
+    <E key="acidshooter_weak" value="3" >
+    </E>
+    <E key="acidshot" value="5" >
+    </E>
+    <E key="alchemist" value="1" >
+    </E>
+    <E key="ant" value="2" >
+    </E>
+    <E key="arrowtrap_left" value="2" >
+    </E>
+    <E key="arrowtrap_right" value="2" >
+    </E>
+    <E key="assassin" value="3" >
+    </E>
+    <E key="barfer" value="1" >
+    </E>
+    <E key="bat" value="21" >
+    </E>
+    <E key="bigbat" value="1" >
+    </E>
+    <E key="bigfirebug" value="2" >
+    </E>
+    <E key="bigzombie" value="14" >
+    </E>
+    <E key="bigzombiehead" value="12" >
+    </E>
+    <E key="bigzombietorso" value="12" >
+    </E>
+    <E key="blob" value="44" >
+    </E>
+    <E key="bloom" value="11" >
+    </E>
+    <E key="boss_alchemist" value="1" >
+    </E>
+    <E key="boss_dragon" value="1" >
+    </E>
+    <E key="boss_pit" value="1" >
+    </E>
+    <E key="chest_mimic" value="1" >
+    </E>
+    <E key="coward" value="10" >
+    </E>
+    <E key="crystal_physics" value="2" >
+    </E>
+    <E key="dripping_oil" value="1" >
+    </E>
+    <E key="dripping_radioactive" value="1" >
+    </E>
+    <E key="dripping_water" value="1" >
+    </E>
+    <E key="dripping_water_heavy" value="1" >
+    </E>
+    <E key="drone_lasership" value="18" >
+    </E>
+    <E key="drone_physics" value="9" >
+    </E>
+    <E key="egg_worm" value="1" >
+    </E>
+    <E key="enlightened_alchemist" value="8" >
+    </E>
+    <E key="failed_alchemist" value="14" >
+    </E>
+    <E key="failed_alchemist_b" value="5" >
+    </E>
+    <E key="failed_alchemist_orb" value="4" >
+    </E>
+    <E key="firebug" value="3" >
+    </E>
+    <E key="firemage" value="3" >
+    </E>
+    <E key="fireskull" value="3" >
+    </E>
+    <E key="firetrap_left" value="1" >
+    </E>
+    <E key="fish" value="2" >
+    </E>
+    <E key="flamer" value="4" >
+    </E>
+    <E key="fly" value="42" >
+    </E>
+    <E key="frog" value="5" >
+    </E>
+    <E key="fungus" value="3" >
+    </E>
+    <E key="glitter_bomb" value="1" >
+    </E>
+    <E key="glue" value="4" >
+    </E>
+    <E key="goblin_bomb" value="1" >
+    </E>
+    <E key="healerdrone_physics" value="5" >
+    </E>
+    <E key="icemage" value="2" >
+    </E>
+    <E key="icer" value="6" >
+    </E>
+    <E key="iceskull" value="9" >
+    </E>
+    <E key="lasergun" value="20" >
+    </E>
+    <E key="lasershooter" value="8" >
+    </E>
+    <E key="longleg" value="8" >
+    </E>
+    <E key="lukki" value="16" >
+    </E>
+    <E key="lukki_creepy_long" value="5" >
+    </E>
+    <E key="lukki_dark" value="24" >
+    </E>
+    <E key="lukki_eggs" value="11" >
+    </E>
+    <E key="lukki_longleg" value="3" >
+    </E>
+    <E key="lukki_tiny" value="13" >
+    </E>
+    <E key="lurker" value="4" >
+    </E>
+    <E key="maggot" value="2" >
+    </E>
+    <E key="mine_scavenger" value="6" >
+    </E>
+    <E key="miner" value="12" >
+    </E>
+    <E key="miner_chef" value="1" >
+    </E>
+    <E key="miner_weak" value="15" >
+    </E>
+    <E key="miniblob" value="212" >
+    </E>
+    <E key="minipit" value="6" >
+    </E>
+    <E key="missilecrab" value="3" >
+    </E>
+    <E key="monk" value="13" >
+    </E>
+    <E key="music_machine_01" value="1" >
+    </E>
+    <E key="necrobot" value="1" >
+    </E>
+    <E key="necrobot_super" value="1" >
+    </E>
+    <E key="necromancer_shop" value="3" >
+    </E>
+    <E key="phantom_a" value="1" >
+    </E>
+    <E key="phantom_b" value="1" >
+    </E>
+    <E key="physics_torch_stand" value="4" >
+    </E>
+    <E key="player" value="1" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="powder_stash" value="2" >
+    </E>
+    <E key="rat" value="10" >
+    </E>
+    <E key="roboguard" value="10" >
+    </E>
+    <E key="root_grower" value="10" >
+    </E>
+    <E key="root_grower_branch" value="4" >
+    </E>
+    <E key="scavenger_clusterbomb" value="10" >
+    </E>
+    <E key="scavenger_glue" value="13" >
+    </E>
+    <E key="scavenger_grenade" value="155" >
+    </E>
+    <E key="scavenger_heal" value="10" >
+    </E>
+    <E key="scavenger_invis" value="6" >
+    </E>
+    <E key="scavenger_leader" value="18" >
+    </E>
+    <E key="scavenger_mine" value="6" >
+    </E>
+    <E key="scavenger_poison" value="10" >
+    </E>
+    <E key="scavenger_shield" value="2" >
+    </E>
+    <E key="scavenger_smg" value="76" >
+    </E>
+    <E key="scorpion" value="2" >
+    </E>
+    <E key="shaman" value="1" >
+    </E>
+    <E key="shooterflower" value="14" >
+    </E>
+    <E key="shotgunner" value="25" >
+    </E>
+    <E key="shotgunner_weak" value="7" >
+    </E>
+    <E key="skullfly" value="3" >
+    </E>
+    <E key="skullrat" value="4" >
+    </E>
+    <E key="slimeshooter" value="12" >
+    </E>
+    <E key="slimeshooter_weak" value="6" >
+    </E>
+    <E key="sniper" value="24" >
+    </E>
+    <E key="spearbot" value="1" >
+    </E>
+    <E key="statue" value="2" >
+    </E>
+    <E key="tank" value="10" >
+    </E>
+    <E key="tank_rocket" value="2" >
+    </E>
+    <E key="tank_super" value="2" >
+    </E>
+    <E key="tentacler" value="14" >
+    </E>
+    <E key="tentacler_small" value="11" >
+    </E>
+    <E key="thundermage" value="6" >
+    </E>
+    <E key="thunderskull" value="2" >
+    </E>
+    <E key="tnt" value="2" >
+    </E>
+    <E key="turret_left" value="2" >
+    </E>
+    <E key="turret_right" value="4" >
+    </E>
+    <E key="wizard_dark" value="2" >
+    </E>
+    <E key="wizard_hearty" value="1" >
+    </E>
+    <E key="wizard_homing" value="2" >
+    </E>
+    <E key="wizard_neutral" value="4" >
+    </E>
+    <E key="wizard_poly" value="2" >
+    </E>
+    <E key="wizard_returner" value="6" >
+    </E>
+    <E key="wizard_tele" value="3" >
+    </E>
+    <E key="wizard_twitchy" value="5" >
+    </E>
+    <E key="wizard_weaken" value="1" >
+    </E>
+    <E key="worm" value="9" >
+    </E>
+    <E key="worm_big" value="1" >
+    </E>
+    <E key="worm_big_worm_rain" value="17" >
+    </E>
+    <E key="worm_tiny" value="2" >
+    </E>
+    <E key="wraith" value="1" >
+    </E>
+    <E key="zombie" value="7" >
+    </E>
+    <E key="zombie_weak" value="10" >
+    </E>
+  </kill_map>
+</Stats>

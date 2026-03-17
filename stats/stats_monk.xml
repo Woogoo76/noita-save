@@ -1,0 +1,48 @@
+<Stats deaths="128" kills="44" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="20" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="4" >
+    </E>
+    <E key="NULL | damage from material: acid" value="7" >
+    </E>
+    <E key="effect_curse_cloud_01_temporary | $damage_explosion" value="3" >
+    </E>
+    <E key="mist_slime | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="monk | $damage_projectile" value="1" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="8" >
+    </E>
+    <E key="player | $damage_fire" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="50" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_electricity" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="4" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="21" >
+    </E>
+    <E key="worm_tiny | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="mine" value="1" >
+    </E>
+    <E key="monk" value="1" >
+    </E>
+    <E key="pollen" value="14" >
+    </E>
+    <E key="rat" value="27" >
+    </E>
+    <E key="scavenger_smg" value="1" >
+    </E>
+  </kill_map>
+</Stats>

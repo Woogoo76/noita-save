@@ -1,0 +1,22 @@
+<Stats deaths="14" kills="3" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_explosion" value="3" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="player | $damage_ice" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="4" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="4" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="fungus_big" value="1" >
+    </E>
+    <E key="lukki_creepy_long" value="2" >
+    </E>
+  </kill_map>
+</Stats>

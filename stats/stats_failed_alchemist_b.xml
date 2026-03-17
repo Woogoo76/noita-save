@@ -1,0 +1,22 @@
+<Stats deaths="53" kills="0" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="lasergun | $damage_projectile" value="35" >
+    </E>
+    <E key="player | $damage_projectile" value="5" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="5" >
+    </E>
+    <E key="skullrat | $damage_melee" value="1" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+    <E key="worm_skull | worm bite" value="3" >
+    </E>
+    <E key="wraith_glowing | $damage_holy" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+  </kill_map>
+</Stats>

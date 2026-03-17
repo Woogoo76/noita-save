@@ -1,0 +1,48 @@
+<Stats deaths="93" kills="166" player_kills="23" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_physicshit" value="52" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="player | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_kick" value="9" >
+    </E>
+    <E key="player | $damage_projectile" value="17" >
+    </E>
+    <E key="player_rng_items | $damage_ice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_kick" value="5" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="3" >
+    </E>
+    <E key="tentacle_portal | $damage_melee" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="1" >
+    </E>
+    <E key="bomb" value="2" >
+    </E>
+    <E key="firebug" value="4" >
+    </E>
+    <E key="fish" value="99" >
+    </E>
+    <E key="fungus" value="11" >
+    </E>
+    <E key="glitter_bomb" value="1" >
+    </E>
+    <E key="mine" value="7" >
+    </E>
+    <E key="pebble_player_physics" value="14" >
+    </E>
+    <E key="player" value="23" >
+    </E>
+    <E key="player_rng_items" value="1" >
+    </E>
+    <E key="rat" value="3" >
+    </E>
+  </kill_map>
+</Stats>

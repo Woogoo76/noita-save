@@ -1,0 +1,104 @@
+<Stats deaths="38" kills="731" player_kills="5" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="6" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="bigbat | $damage_melee" value="1" >
+    </E>
+    <E key="miner | $damage_explosion" value="1" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="7" >
+    </E>
+    <E key="player | $damage_projectile" value="10" >
+    </E>
+    <E key="player | $damage_slice" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="1" >
+    </E>
+    <E key="scavenger_clusterbomb | $damage_projectile" value="1" >
+    </E>
+    <E key="tank | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="ant" value="1" >
+    </E>
+    <E key="bat" value="11" >
+    </E>
+    <E key="bigfirebug" value="2" >
+    </E>
+    <E key="bloom" value="1" >
+    </E>
+    <E key="bomb" value="1" >
+    </E>
+    <E key="firebug" value="5" >
+    </E>
+    <E key="firemage_weak" value="1" >
+    </E>
+    <E key="fly" value="5" >
+    </E>
+    <E key="frog" value="5" >
+    </E>
+    <E key="fungus" value="1" >
+    </E>
+    <E key="giantshooter" value="2" >
+    </E>
+    <E key="goblin_bomb" value="3" >
+    </E>
+    <E key="iceskull" value="2" >
+    </E>
+    <E key="longleg" value="19" >
+    </E>
+    <E key="miner" value="10" >
+    </E>
+    <E key="miner_weak" value="18" >
+    </E>
+    <E key="miniblob" value="1" >
+    </E>
+    <E key="plague_rats_rat" value="1" >
+    </E>
+    <E key="player" value="5" >
+    </E>
+    <E key="pollen" value="559" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="rat" value="16" >
+    </E>
+    <E key="scavenger_grenade" value="1" >
+    </E>
+    <E key="scavenger_smg" value="2" >
+    </E>
+    <E key="shotgunner" value="12" >
+    </E>
+    <E key="shotgunner_weak" value="6" >
+    </E>
+    <E key="slime" value="6" >
+    </E>
+    <E key="slimeshooter" value="7" >
+    </E>
+    <E key="slimeshooter_weak" value="7" >
+    </E>
+    <E key="sniper" value="3" >
+    </E>
+    <E key="tnt" value="1" >
+    </E>
+    <E key="zombie" value="4" >
+    </E>
+    <E key="zombie_weak" value="12" >
+    </E>
+  </kill_map>
+</Stats>

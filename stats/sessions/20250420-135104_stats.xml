@@ -1,0 +1,46 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="18" damage_taken="132.761" dead="1" death_count="0" death_pos.x="-11187.5" death_pos.y="2819.9" enemies_killed="1289" gold="16980" gold_all="29555" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="89" kicks="27" killed_by=" | explosion" killed_by_extra="" places_visited="18" playtime="13933.5" playtime_str="3:52:13" projectiles_shot="73843" streaks="0" teleports="61" wands_edited="21" world_seed="1254959669" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="12" damage_taken="32.6666" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="666" gold="5544" gold_all="12009" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="65" kicks="23" killed_by="" killed_by_extra="" places_visited="12" playtime="9064.03" playtime_str="2:31:04" projectiles_shot="31227" streaks="0" teleports="28" wands_edited="17" world_seed="1254959669" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_crypt" value="1" >
+    </E>
+    <E key="$biome_desert" value="1" >
+    </E>
+    <E key="$biome_dragoncave" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_fungicave" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_liquidcave" value="1" >
+    </E>
+    <E key="$biome_orbroom" value="1" >
+    </E>
+    <E key="$biome_rainforest" value="1" >
+    </E>
+    <E key="$biome_rainforest_dark" value="1" >
+    </E>
+    <E key="$biome_secret_lab" value="1" >
+    </E>
+    <E key="$biome_snowcastle" value="1" >
+    </E>
+    <E key="$biome_snowcave" value="1" >
+    </E>
+    <E key="$biome_vault" value="1" >
+    </E>
+    <E key="$biome_vault_frozen" value="1" >
+    </E>
+    <E key="$biome_winter" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

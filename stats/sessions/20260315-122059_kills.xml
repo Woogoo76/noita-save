@@ -1,0 +1,138 @@
+<Stats deaths="1" kills="395" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | damage from material: acid" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="9" >
+    </E>
+    <E key="acidshooter_weak" value="1" >
+    </E>
+    <E key="acidshot" value="5" >
+    </E>
+    <E key="alchemist" value="1" >
+    </E>
+    <E key="ant" value="1" >
+    </E>
+    <E key="assassin" value="1" >
+    </E>
+    <E key="bat" value="29" >
+    </E>
+    <E key="bigbat" value="3" >
+    </E>
+    <E key="bigfirebug" value="3" >
+    </E>
+    <E key="bigzombiehead" value="1" >
+    </E>
+    <E key="blob" value="12" >
+    </E>
+    <E key="bloom" value="4" >
+    </E>
+    <E key="bomb_small" value="1" >
+    </E>
+    <E key="coward" value="1" >
+    </E>
+    <E key="drone_lasership" value="6" >
+    </E>
+    <E key="drone_physics" value="1" >
+    </E>
+    <E key="firebug" value="26" >
+    </E>
+    <E key="firebugnest" value="3" >
+    </E>
+    <E key="fish" value="3" >
+    </E>
+    <E key="flamer" value="1" >
+    </E>
+    <E key="fly" value="5" >
+    </E>
+    <E key="frog" value="6" >
+    </E>
+    <E key="fungus" value="2" >
+    </E>
+    <E key="giantshooter_weak" value="1" >
+    </E>
+    <E key="goblin_bomb" value="4" >
+    </E>
+    <E key="iceskull" value="4" >
+    </E>
+    <E key="lasershooter" value="2" >
+    </E>
+    <E key="longleg" value="6" >
+    </E>
+    <E key="lukki" value="3" >
+    </E>
+    <E key="lukki_longleg" value="2" >
+    </E>
+    <E key="mine_scavenger" value="3" >
+    </E>
+    <E key="miner" value="6" >
+    </E>
+    <E key="miner_fire" value="2" >
+    </E>
+    <E key="miner_weak" value="7" >
+    </E>
+    <E key="miniblob" value="69" >
+    </E>
+    <E key="necromancer_shop" value="2" >
+    </E>
+    <E key="necromancer_super" value="1" >
+    </E>
+    <E key="physics_torch_stand" value="1" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="rat" value="6" >
+    </E>
+    <E key="roboguard" value="3" >
+    </E>
+    <E key="scavenger_glue" value="2" >
+    </E>
+    <E key="scavenger_grenade" value="39" >
+    </E>
+    <E key="scavenger_heal" value="5" >
+    </E>
+    <E key="scavenger_invis" value="1" >
+    </E>
+    <E key="scavenger_leader" value="4" >
+    </E>
+    <E key="scavenger_mine" value="2" >
+    </E>
+    <E key="scavenger_poison" value="2" >
+    </E>
+    <E key="scavenger_smg" value="21" >
+    </E>
+    <E key="shooterflower" value="2" >
+    </E>
+    <E key="shotgunner" value="17" >
+    </E>
+    <E key="shotgunner_weak" value="1" >
+    </E>
+    <E key="slimeshooter" value="13" >
+    </E>
+    <E key="sniper" value="8" >
+    </E>
+    <E key="tank" value="5" >
+    </E>
+    <E key="tank_rocket" value="3" >
+    </E>
+    <E key="tentacler" value="3" >
+    </E>
+    <E key="tentacler_small" value="4" >
+    </E>
+    <E key="turret_left" value="1" >
+    </E>
+    <E key="wizard_dark" value="1" >
+    </E>
+    <E key="wizard_twitchy" value="2" >
+    </E>
+    <E key="worm" value="3" >
+    </E>
+    <E key="worm_big" value="2" >
+    </E>
+    <E key="zombie" value="2" >
+    </E>
+    <E key="zombie_weak" value="4" >
+    </E>
+  </kill_map>
+</Stats>

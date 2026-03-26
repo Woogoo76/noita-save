@@ -1,0 +1,80 @@
+<Stats deaths="1" kills="158" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | damage from material: freezing vapour" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="3" >
+    </E>
+    <E key="bigfirebug" value="1" >
+    </E>
+    <E key="blob" value="2" >
+    </E>
+    <E key="chest_mimic" value="1" >
+    </E>
+    <E key="drone_lasership" value="2" >
+    </E>
+    <E key="firebug" value="2" >
+    </E>
+    <E key="firemage_weak" value="2" >
+    </E>
+    <E key="fireskull" value="1" >
+    </E>
+    <E key="fly" value="2" >
+    </E>
+    <E key="giant" value="1" >
+    </E>
+    <E key="icemage" value="1" >
+    </E>
+    <E key="iceskull" value="1" >
+    </E>
+    <E key="longleg" value="12" >
+    </E>
+    <E key="miner" value="5" >
+    </E>
+    <E key="miner_weak" value="9" >
+    </E>
+    <E key="miniblob" value="6" >
+    </E>
+    <E key="monk" value="1" >
+    </E>
+    <E key="necromancer_shop" value="3" >
+    </E>
+    <E key="pebble_physics" value="1" >
+    </E>
+    <E key="pebble_player_physics" value="1" >
+    </E>
+    <E key="rat" value="5" >
+    </E>
+    <E key="scavenger_grenade" value="25" >
+    </E>
+    <E key="scavenger_heal" value="1" >
+    </E>
+    <E key="scavenger_leader" value="2" >
+    </E>
+    <E key="scavenger_smg" value="18" >
+    </E>
+    <E key="shotgunner" value="7" >
+    </E>
+    <E key="shotgunner_weak" value="1" >
+    </E>
+    <E key="slimeshooter" value="2" >
+    </E>
+    <E key="slimeshooter_weak" value="2" >
+    </E>
+    <E key="sniper" value="15" >
+    </E>
+    <E key="tank" value="3" >
+    </E>
+    <E key="tank_super" value="1" >
+    </E>
+    <E key="tentacler_small" value="3" >
+    </E>
+    <E key="thundermage" value="2" >
+    </E>
+    <E key="zombie" value="3" >
+    </E>
+    <E key="zombie_weak" value="11" >
+    </E>
+  </kill_map>
+</Stats>

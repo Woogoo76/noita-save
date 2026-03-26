@@ -1,0 +1,108 @@
+<Stats deaths="1" kills="218" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="3" >
+    </E>
+    <E key="acidshot" value="5" >
+    </E>
+    <E key="ant" value="2" >
+    </E>
+    <E key="bat" value="22" >
+    </E>
+    <E key="bigbat" value="1" >
+    </E>
+    <E key="bigfirebug" value="8" >
+    </E>
+    <E key="blob" value="3" >
+    </E>
+    <E key="chest_mimic" value="1" >
+    </E>
+    <E key="drone_physics" value="2" >
+    </E>
+    <E key="enlightened_alchemist" value="1" >
+    </E>
+    <E key="firebug" value="19" >
+    </E>
+    <E key="firebugnest" value="2" >
+    </E>
+    <E key="firemage_weak" value="3" >
+    </E>
+    <E key="fireskull" value="1" >
+    </E>
+    <E key="fish" value="1" >
+    </E>
+    <E key="frog" value="9" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="fungus" value="2" >
+    </E>
+    <E key="giantshooter" value="1" >
+    </E>
+    <E key="giantshooter_weak" value="1" >
+    </E>
+    <E key="glitter_bomb" value="2" >
+    </E>
+    <E key="iceskull" value="1" >
+    </E>
+    <E key="longleg" value="10" >
+    </E>
+    <E key="mine_scavenger" value="1" >
+    </E>
+    <E key="miner" value="7" >
+    </E>
+    <E key="miner_fire" value="1" >
+    </E>
+    <E key="miner_weak" value="8" >
+    </E>
+    <E key="miniblob" value="25" >
+    </E>
+    <E key="potion" value="2" >
+    </E>
+    <E key="rat" value="1" >
+    </E>
+    <E key="roboguard" value="3" >
+    </E>
+    <E key="scavenger_grenade" value="1" >
+    </E>
+    <E key="scavenger_invis" value="4" >
+    </E>
+    <E key="scavenger_smg" value="1" >
+    </E>
+    <E key="shaman" value="1" >
+    </E>
+    <E key="shotgunner" value="6" >
+    </E>
+    <E key="shotgunner_weak" value="4" >
+    </E>
+    <E key="slimeshooter" value="10" >
+    </E>
+    <E key="slimeshooter_weak" value="2" >
+    </E>
+    <E key="sniper" value="1" >
+    </E>
+    <E key="tank" value="1" >
+    </E>
+    <E key="tentacler" value="1" >
+    </E>
+    <E key="tentacler_small" value="6" >
+    </E>
+    <E key="tnt" value="1" >
+    </E>
+    <E key="wizard_dark" value="1" >
+    </E>
+    <E key="wizard_neutral" value="1" >
+    </E>
+    <E key="wizard_poly" value="3" >
+    </E>
+    <E key="wizard_returner" value="2" >
+    </E>
+    <E key="zombie" value="12" >
+    </E>
+    <E key="zombie_weak" value="11" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,34 +1,36 @@
-<Stats deaths="774" kills="883" player_kills="6" player_projectile_count="0" >
+<Stats deaths="837" kills="943" player_kills="6" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="19" >
+    <E key="NULL | $damage_drowning" value="20" >
     </E>
     <E key="NULL | $damage_electricity" value="13" >
     </E>
-    <E key="NULL | $damage_explosion" value="99" >
+    <E key="NULL | $damage_explosion" value="107" >
     </E>
-    <E key="NULL | $damage_fire" value="21" >
+    <E key="NULL | $damage_fire" value="23" >
     </E>
     <E key="NULL | $damage_ice" value="4" >
     </E>
-    <E key="NULL | $damage_physicshit" value="54" >
+    <E key="NULL | $damage_physicshit" value="60" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
-    <E key="NULL | $damage_radioactive" value="50" >
+    <E key="NULL | $damage_radioactive" value="52" >
     </E>
     <E key="NULL | damage from material: acid" value="3" >
     </E>
     <E key="NULL | damage from material: freezing liquid" value="6" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="15" >
+    <E key="NULL | damage from material: freezing vapour" value="16" >
     </E>
     <E key="blob | $damage_melee" value="1" >
+    </E>
+    <E key="boss_pit | $damage_explosion" value="1" >
     </E>
     <E key="contact_damage | $damage_curse" value="1" >
     </E>
     <E key="death_ghost | $damage_curse" value="2" >
     </E>
-    <E key="drone_lasership | $damage_projectile" value="6" >
+    <E key="drone_lasership | $damage_projectile" value="7" >
     </E>
     <E key="effect_curse_cloud_01_temporary | $damage_explosion" value="1" >
     </E>
@@ -42,7 +44,7 @@
     </E>
     <E key="icemage | $damage_ice" value="1" >
     </E>
-    <E key="iceskull | $damage_explosion" value="7" >
+    <E key="iceskull | $damage_explosion" value="8" >
     </E>
     <E key="iceskull | $damage_ice" value="6" >
     </E>
@@ -52,7 +54,7 @@
     </E>
     <E key="mist_slime | $damage_plasmabeam" value="4" >
     </E>
-    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    <E key="orb_laseremitter | $damage_plasmabeam" value="5" >
     </E>
     <E key="phantom_b | $damage_melee" value="1" >
     </E>
@@ -62,13 +64,13 @@
     </E>
     <E key="player | $damage_electricity" value="2" >
     </E>
-    <E key="player | $damage_explosion" value="40" >
+    <E key="player | $damage_explosion" value="43" >
     </E>
     <E key="player | $damage_fire" value="7" >
     </E>
     <E key="player | $damage_ice" value="9" >
     </E>
-    <E key="player | $damage_projectile" value="260" >
+    <E key="player | $damage_projectile" value="273" >
     </E>
     <E key="player | $damage_slice" value="9" >
     </E>
@@ -76,7 +78,7 @@
     </E>
     <E key="player_rng_items | $damage_ice" value="4" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="42" >
+    <E key="player_rng_items | $damage_projectile" value="58" >
     </E>
     <E key="player_rng_items | $damage_slice" value="2" >
     </E>
@@ -88,7 +90,7 @@
     </E>
     <E key="slimeshooter | $damage_projectile" value="1" >
     </E>
-    <E key="sniper | $damage_explosion" value="4" >
+    <E key="sniper | $damage_explosion" value="5" >
     </E>
     <E key="tank_rocket | $damage_explosion" value="1" >
     </E>
@@ -102,9 +104,9 @@
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
-    <E key="worm_big | worm bite" value="32" >
+    <E key="worm_big | worm bite" value="33" >
     </E>
-    <E key="worm_tiny | worm bite" value="6" >
+    <E key="worm_tiny | worm bite" value="8" >
     </E>
   </death_map>
   <kill_map>
@@ -124,7 +126,7 @@
     </E>
     <E key="icemage" value="1" >
     </E>
-    <E key="iceskull" value="76" >
+    <E key="iceskull" value="82" >
     </E>
     <E key="miner" value="4" >
     </E>
@@ -136,27 +138,29 @@
     </E>
     <E key="player" value="6" >
     </E>
+    <E key="playerghost" value="1" >
+    </E>
     <E key="pollen" value="5" >
     </E>
-    <E key="rat" value="515" >
+    <E key="rat" value="550" >
     </E>
     <E key="scavenger_glue" value="1" >
     </E>
-    <E key="scavenger_grenade" value="21" >
+    <E key="scavenger_grenade" value="25" >
     </E>
-    <E key="scavenger_heal" value="4" >
+    <E key="scavenger_heal" value="5" >
     </E>
-    <E key="scavenger_smg" value="17" >
+    <E key="scavenger_smg" value="20" >
     </E>
     <E key="sheep" value="33" >
     </E>
     <E key="sheep_fly" value="1" >
     </E>
-    <E key="shotgunner" value="32" >
+    <E key="shotgunner" value="35" >
     </E>
-    <E key="slimeshooter" value="76" >
+    <E key="slimeshooter" value="82" >
     </E>
-    <E key="sniper" value="4" >
+    <E key="sniper" value="5" >
     </E>
     <E key="tank" value="1" >
     </E>

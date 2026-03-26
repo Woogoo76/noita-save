@@ -1,4 +1,4 @@
-<Stats deaths="93" kills="8" player_kills="0" player_projectile_count="0" >
+<Stats deaths="96" kills="10" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="1" >
     </E>
@@ -26,13 +26,13 @@
     </E>
     <E key="player | $damage_ice" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="24" >
+    <E key="player | $damage_projectile" value="25" >
     </E>
     <E key="player | $damage_slice" value="2" >
     </E>
     <E key="player_rng_items | $damage_melee" value="2" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="1" >
+    <E key="player_rng_items | $damage_projectile" value="3" >
     </E>
     <E key="scavenger_poison | $damage_projectile" value="2" >
     </E>
@@ -44,7 +44,11 @@
     </E>
     <E key="fly" value="1" >
     </E>
+    <E key="physics_torch_stand" value="1" >
+    </E>
     <E key="rat" value="2" >
+    </E>
+    <E key="scorpion" value="1" >
     </E>
     <E key="sheep" value="1" >
     </E>

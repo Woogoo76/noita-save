@@ -1,22 +1,24 @@
-<Stats deaths="130" kills="131" player_kills="0" player_projectile_count="0" >
+<Stats deaths="156" kills="157" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="6" >
+    <E key="NULL | $damage_drowning" value="7" >
     </E>
     <E key="NULL | $damage_electricity" value="3" >
     </E>
-    <E key="NULL | $damage_explosion" value="50" >
+    <E key="NULL | $damage_explosion" value="60" >
     </E>
-    <E key="NULL | $damage_fire" value="7" >
+    <E key="NULL | $damage_fire" value="8" >
     </E>
     <E key="NULL | damage from material: lava" value="2" >
     </E>
-    <E key="blob | $damage_melee" value="2" >
+    <E key="blob | $damage_melee" value="4" >
     </E>
     <E key="iceskull | $damage_ice" value="1" >
     </E>
-    <E key="lukki | hit" value="1" >
+    <E key="lukki | hit" value="2" >
     </E>
     <E key="miniblob | $damage_melee" value="3" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
     </E>
     <E key="player | $damage_explosion" value="9" >
     </E>
@@ -24,17 +26,17 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="25" >
+    <E key="player | $damage_projectile" value="31" >
     </E>
     <E key="player_rng_items | $damage_explosion" value="1" >
     </E>
     <E key="player_rng_items | $damage_ice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="4" >
+    <E key="player_rng_items | $damage_projectile" value="7" >
     </E>
     <E key="playerghost | $damage_projectile" value="1" >
     </E>
-    <E key="roboguard | $damage_melee" value="1" >
+    <E key="roboguard | $damage_melee" value="2" >
     </E>
     <E key="roboguard | $damage_projectile" value="1" >
     </E>
@@ -56,23 +58,25 @@
   <kill_map>
     <E key="acidshooter" value="2" >
     </E>
+    <E key="alchemist" value="3" >
+    </E>
     <E key="bat" value="1" >
     </E>
-    <E key="blob" value="14" >
+    <E key="blob" value="17" >
     </E>
     <E key="drone_physics" value="3" >
     </E>
-    <E key="frog" value="1" >
+    <E key="frog" value="2" >
     </E>
-    <E key="frog_big" value="3" >
+    <E key="frog_big" value="4" >
     </E>
     <E key="miner" value="1" >
     </E>
-    <E key="miniblob" value="73" >
+    <E key="miniblob" value="86" >
     </E>
     <E key="plague_rats_rat" value="1" >
     </E>
-    <E key="rat" value="13" >
+    <E key="rat" value="17" >
     </E>
     <E key="roboguard" value="1" >
     </E>
@@ -84,7 +88,7 @@
     </E>
     <E key="tentacler_small" value="1" >
     </E>
-    <E key="zombie" value="14" >
+    <E key="zombie" value="15" >
     </E>
   </kill_map>
 </Stats>

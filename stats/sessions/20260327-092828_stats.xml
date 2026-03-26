@@ -1,0 +1,30 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="10" damage_taken="20.7329" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="255" gold="3542" gold_all="4637" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="43" kicks="37" killed_by="" killed_by_extra="" places_visited="10" playtime="4008.02" playtime_str="1:06:48" projectiles_shot="35592" streaks="0" teleports="2" wands_edited="11" world_seed="1830190472" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="2" damage_taken="3.59102" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="33" gold="313" gold_all="963" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="10" kicks="17" killed_by="" killed_by_extra="" places_visited="2" playtime="1073.38" playtime_str="0:17:53" projectiles_shot="315" streaks="0" teleports="0" wands_edited="4" world_seed="1830190472" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_desert" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_fungicave" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_liquidcave" value="1" >
+    </E>
+    <E key="$biome_orbroom" value="1" >
+    </E>
+    <E key="$biome_pyramid" value="1" >
+    </E>
+    <E key="$biome_winter" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

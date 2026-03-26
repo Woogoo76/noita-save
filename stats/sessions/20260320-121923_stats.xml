@@ -1,0 +1,18 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="4" damage_taken="9.37986" dead="1" death_count="0" death_pos.x="-298.508" death_pos.y="2388.22" enemies_killed="81" gold="1469" gold_all="1539" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="13" kicks="13" killed_by="Haulikkohiisi | projectile" killed_by_extra="" places_visited="4" playtime="1934.73" playtime_str="0:32:14" projectiles_shot="1367" streaks="0" teleports="0" wands_edited="4" world_seed="1922717332" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="3" damage_taken="3.92833" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="38" gold="948" gold_all="1018" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="8" kicks="3" killed_by="" killed_by_extra="" places_visited="3" playtime="940.267" playtime_str="0:15:40" projectiles_shot="196" streaks="0" teleports="0" wands_edited="4" world_seed="1922717332" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

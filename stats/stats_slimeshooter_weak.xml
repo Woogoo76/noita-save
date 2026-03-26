@@ -1,46 +1,48 @@
-<Stats deaths="1226" kills="355" player_kills="2" player_projectile_count="0" >
+<Stats deaths="1353" kills="389" player_kills="2" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="16" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="40" >
+    <E key="NULL | $damage_explosion" value="41" >
     </E>
-    <E key="NULL | $damage_fire" value="126" >
+    <E key="NULL | $damage_fire" value="139" >
     </E>
     <E key="NULL | $damage_physicshit" value="15" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | damage from material: lava" value="3" >
+    <E key="NULL | damage from material: lava" value="4" >
     </E>
-    <E key="firemage_weak | $damage_explosion" value="9" >
+    <E key="broken_wand | $damage_projectile" value="1" >
+    </E>
+    <E key="firemage_weak | $damage_explosion" value="14" >
     </E>
     <E key="firemage_weak | $damage_fire" value="2" >
     </E>
     <E key="longleg | $damage_melee" value="10" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="54" >
+    <E key="miner_weak | $damage_explosion" value="58" >
     </E>
-    <E key="miner_weak | $damage_melee" value="12" >
+    <E key="miner_weak | $damage_melee" value="13" >
     </E>
-    <E key="miner_weak | $damage_projectile" value="1" >
+    <E key="miner_weak | $damage_projectile" value="2" >
     </E>
     <E key="orb_laseremitter | $damage_plasmabeam" value="3" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="12" >
+    <E key="player | $damage_explosion" value="15" >
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="590" >
+    <E key="player | $damage_projectile" value="638" >
     </E>
-    <E key="player | $damage_slice" value="113" >
+    <E key="player | $damage_slice" value="123" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="48" >
+    <E key="player_rng_items | $damage_projectile" value="66" >
     </E>
-    <E key="player_rng_items | $damage_slice" value="15" >
+    <E key="player_rng_items | $damage_slice" value="29" >
     </E>
     <E key="playerghost | $damage_explosion" value="3" >
     </E>
@@ -50,21 +52,21 @@
     </E>
     <E key="shotgunner_weak | $damage_melee" value="2" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="54" >
+    <E key="shotgunner_weak | $damage_projectile" value="57" >
     </E>
     <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
     </E>
     <E key="slimeshooter_nontoxic | $damage_projectile" value="4" >
     </E>
-    <E key="slimeshooter_weak | $damage_explosion" value="28" >
+    <E key="slimeshooter_weak | $damage_explosion" value="29" >
     </E>
-    <E key="worm | worm bite" value="20" >
+    <E key="worm | worm bite" value="21" >
     </E>
     <E key="worm_end | worm bite" value="1" >
     </E>
     <E key="worm_tiny | worm bite" value="1" >
     </E>
-    <E key="zombie_weak | $damage_melee" value="33" >
+    <E key="zombie_weak | $damage_melee" value="35" >
     </E>
   </death_map>
   <kill_map>
@@ -74,11 +76,11 @@
     </E>
     <E key="fireskull" value="1" >
     </E>
-    <E key="longleg" value="85" >
+    <E key="longleg" value="95" >
     </E>
     <E key="mine" value="1" >
     </E>
-    <E key="miner_weak" value="23" >
+    <E key="miner_weak" value="28" >
     </E>
     <E key="player" value="2" >
     </E>
@@ -88,13 +90,15 @@
     </E>
     <E key="sheep" value="1" >
     </E>
-    <E key="shotgunner_weak" value="18" >
+    <E key="shotgunner_weak" value="24" >
     </E>
-    <E key="slimeshooter_weak" value="28" >
+    <E key="slimeshooter_nontoxic" value="1" >
     </E>
-    <E key="zombie" value="1" >
+    <E key="slimeshooter_weak" value="29" >
     </E>
-    <E key="zombie_weak" value="182" >
+    <E key="zombie" value="2" >
+    </E>
+    <E key="zombie_weak" value="192" >
     </E>
   </kill_map>
 </Stats>

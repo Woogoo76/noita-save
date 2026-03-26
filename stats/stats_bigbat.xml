@@ -1,14 +1,14 @@
-<Stats deaths="172" kills="53" player_kills="0" player_projectile_count="0" >
+<Stats deaths="193" kills="62" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="8" >
+    <E key="NULL | $damage_explosion" value="9" >
     </E>
-    <E key="NULL | $damage_fire" value="20" >
+    <E key="NULL | $damage_fire" value="22" >
     </E>
-    <E key="NULL | $damage_physicshit" value="7" >
+    <E key="NULL | $damage_physicshit" value="10" >
     </E>
-    <E key="NULL | damage from material: lava" value="1" >
+    <E key="NULL | damage from material: lava" value="2" >
     </E>
     <E key="bigfirebug | $damage_projectile" value="1" >
     </E>
@@ -24,7 +24,7 @@
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="21" >
+    <E key="player | $damage_explosion" value="24" >
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
@@ -32,7 +32,7 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="76" >
+    <E key="player | $damage_projectile" value="84" >
     </E>
     <E key="player | $damage_slice" value="11" >
     </E>
@@ -40,33 +40,35 @@
     </E>
     <E key="player_rng_items | $damage_explosion" value="2" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="4" >
+    <E key="player_rng_items | $damage_projectile" value="6" >
     </E>
     <E key="player_rng_items | $damage_slice" value="5" >
     </E>
-    <E key="rat | $damage_melee" value="2" >
+    <E key="rat | $damage_melee" value="3" >
     </E>
   </death_map>
   <kill_map>
     <E key="alchemist" value="2" >
     </E>
-    <E key="bigfirebug" value="2" >
+    <E key="bigfirebug" value="3" >
     </E>
-    <E key="firebug" value="2" >
+    <E key="firebug" value="6" >
     </E>
     <E key="fungus" value="1" >
     </E>
     <E key="goblin_bomb" value="4" >
     </E>
-    <E key="miner" value="3" >
+    <E key="miner" value="4" >
     </E>
     <E key="miner_fire" value="1" >
     </E>
     <E key="playerghost" value="1" >
     </E>
-    <E key="rat" value="32" >
+    <E key="rat" value="34" >
     </E>
     <E key="shotgunner" value="5" >
+    </E>
+    <E key="slimespirit" value="1" >
     </E>
   </kill_map>
 </Stats>

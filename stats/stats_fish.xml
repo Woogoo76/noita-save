@@ -1,4 +1,4 @@
-<Stats deaths="498" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="566" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="17" >
     </E>
@@ -12,9 +12,9 @@
     </E>
     <E key="mist_slime | $damage_plasmabeam" value="3" >
     </E>
-    <E key="necromancer_shop | $damage_explosion" value="80" >
+    <E key="necromancer_shop | $damage_explosion" value="102" >
     </E>
-    <E key="necromancer_shop | $damage_projectile" value="19" >
+    <E key="necromancer_shop | $damage_projectile" value="24" >
     </E>
     <E key="necromancer_super | $damage_explosion" value="6" >
     </E>
@@ -24,17 +24,17 @@
     </E>
     <E key="player | $damage_drill" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="12" >
+    <E key="player | $damage_explosion" value="13" >
     </E>
     <E key="player | $damage_hitfx_curse" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="73" >
+    <E key="player | $damage_projectile" value="79" >
     </E>
     <E key="player | $damage_slice" value="7" >
     </E>
     <E key="player_rng_items | $damage_ice" value="2" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="5" >
+    <E key="player_rng_items | $damage_projectile" value="13" >
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
@@ -42,7 +42,7 @@
     </E>
     <E key="wizard_tele | $damage_projectile" value="1" >
     </E>
-    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="251" >
+    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="277" >
     </E>
   </death_map>
   <kill_map>

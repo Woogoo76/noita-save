@@ -1,10 +1,10 @@
-<Stats deaths="127" kills="74" player_kills="0" player_projectile_count="0" >
+<Stats deaths="149" kills="95" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="8" >
+    <E key="NULL | $damage_drowning" value="11" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="34" >
+    <E key="NULL | $damage_explosion" value="42" >
     </E>
     <E key="NULL | $damage_fire" value="6" >
     </E>
@@ -12,13 +12,13 @@
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | damage from material: acid" value="3" >
+    <E key="NULL | damage from material: acid" value="4" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="8" >
+    <E key="NULL | damage from material: toxic rock" value="9" >
     </E>
     <E key="acidshooter | $damage_projectile" value="1" >
     </E>
-    <E key="blob | $damage_melee" value="5" >
+    <E key="blob | $damage_melee" value="6" >
     </E>
     <E key="lukki_dark | $damage_curse" value="1" >
     </E>
@@ -36,13 +36,13 @@
     </E>
     <E key="player | $damage_kick" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="25" >
+    <E key="player | $damage_projectile" value="29" >
     </E>
     <E key="player | $damage_slice" value="3" >
     </E>
     <E key="player_rng_items | $damage_ice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="2" >
+    <E key="player_rng_items | $damage_projectile" value="6" >
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
@@ -62,17 +62,25 @@
     </E>
     <E key="blob" value="1" >
     </E>
+    <E key="bomb" value="2" >
+    </E>
     <E key="egg_monster" value="1" >
     </E>
-    <E key="miniblob" value="15" >
+    <E key="fly" value="1" >
+    </E>
+    <E key="frog" value="2" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="miniblob" value="19" >
     </E>
     <E key="player_rng_items" value="1" >
     </E>
-    <E key="rat" value="44" >
+    <E key="rat" value="53" >
     </E>
     <E key="slimeshooter" value="2" >
     </E>
-    <E key="zombie" value="8" >
+    <E key="zombie" value="10" >
     </E>
   </kill_map>
 </Stats>

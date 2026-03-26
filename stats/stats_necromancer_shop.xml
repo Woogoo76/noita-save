@@ -1,6 +1,6 @@
-<Stats deaths="93" kills="166" player_kills="23" player_projectile_count="0" >
+<Stats deaths="116" kills="210" player_kills="23" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_physicshit" value="52" >
+    <E key="NULL | $damage_physicshit" value="67" >
     </E>
     <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
     </E>
@@ -8,15 +8,15 @@
     </E>
     <E key="player | $damage_explosion" value="2" >
     </E>
-    <E key="player | $damage_kick" value="9" >
+    <E key="player | $damage_kick" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="17" >
+    <E key="player | $damage_projectile" value="21" >
     </E>
     <E key="player_rng_items | $damage_ice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_kick" value="5" >
+    <E key="player_rng_items | $damage_kick" value="6" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="3" >
+    <E key="player_rng_items | $damage_projectile" value="5" >
     </E>
     <E key="tentacle_portal | $damage_melee" value="1" >
     </E>
@@ -28,7 +28,7 @@
     </E>
     <E key="firebug" value="4" >
     </E>
-    <E key="fish" value="99" >
+    <E key="fish" value="126" >
     </E>
     <E key="fungus" value="11" >
     </E>
@@ -36,7 +36,7 @@
     </E>
     <E key="mine" value="7" >
     </E>
-    <E key="pebble_player_physics" value="14" >
+    <E key="pebble_player_physics" value="31" >
     </E>
     <E key="player" value="23" >
     </E>

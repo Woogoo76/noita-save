@@ -1,4 +1,4 @@
-<Stats deaths="229" kills="88" player_kills="0" player_projectile_count="0" >
+<Stats deaths="233" kills="91" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
@@ -26,6 +26,8 @@
     </E>
     <E key="iceskull | $damage_ice" value="6" >
     </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
     <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
     </E>
     <E key="player | $damage_explosion" value="10" >
@@ -44,7 +46,7 @@
     </E>
     <E key="player_rng_items | $damage_kick" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="22" >
+    <E key="player_rng_items | $damage_projectile" value="24" >
     </E>
     <E key="rat | $damage_melee" value="1" >
     </E>
@@ -58,7 +60,7 @@
     </E>
     <E key="thunderskull | $damage_melee" value="1" >
     </E>
-    <E key="worm | worm bite" value="3" >
+    <E key="worm | worm bite" value="4" >
     </E>
     <E key="worm_big | worm bite" value="6" >
     </E>
@@ -80,13 +82,13 @@
     </E>
     <E key="pollen" value="2" >
     </E>
-    <E key="rat" value="67" >
+    <E key="rat" value="68" >
     </E>
     <E key="scavenger_glue" value="1" >
     </E>
     <E key="sheep" value="1" >
     </E>
-    <E key="slimeshooter" value="2" >
+    <E key="slimeshooter" value="4" >
     </E>
     <E key="worm_tiny" value="2" >
     </E>

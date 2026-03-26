@@ -1,8 +1,8 @@
-<Stats deaths="9" kills="6" player_kills="1" player_projectile_count="0" >
+<Stats deaths="11" kills="6" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="player | $damage_projectile" value="5" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="2" >
+    <E key="player_rng_items | $damage_projectile" value="4" >
     </E>
     <E key="slimeshooter_nontoxic | $damage_melee" value="1" >
     </E>

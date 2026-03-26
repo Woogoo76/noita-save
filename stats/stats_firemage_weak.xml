@@ -1,16 +1,16 @@
-<Stats deaths="463" kills="165" player_kills="3" player_projectile_count="0" >
+<Stats deaths="515" kills="185" player_kills="3" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="7" >
+    <E key="NULL | $damage_drowning" value="9" >
     </E>
-    <E key="NULL | $damage_explosion" value="30" >
+    <E key="NULL | $damage_explosion" value="42" >
     </E>
-    <E key="NULL | $damage_physicshit" value="16" >
+    <E key="NULL | $damage_physicshit" value="18" >
     </E>
-    <E key="NULL | $damage_water" value="172" >
+    <E key="NULL | $damage_water" value="184" >
     </E>
-    <E key="NULL | damage from material: Water" value="78" >
+    <E key="NULL | damage from material: Water" value="81" >
     </E>
-    <E key="NULL | damage from material: acid" value="6" >
+    <E key="NULL | damage from material: acid" value="7" >
     </E>
     <E key="NULL | damage from material: brine" value="1" >
     </E>
@@ -30,19 +30,21 @@
     </E>
     <E key="player | $damage_explosion" value="15" >
     </E>
-    <E key="player | $damage_kick" value="6" >
+    <E key="player | $damage_kick" value="7" >
     </E>
-    <E key="player | $damage_projectile" value="93" >
+    <E key="player | $damage_projectile" value="105" >
     </E>
-    <E key="player | $damage_slice" value="12" >
+    <E key="player | $damage_slice" value="13" >
     </E>
-    <E key="player_rng_items | $damage_explosion" value="2" >
+    <E key="player_rng_items | $damage_explosion" value="3" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="7" >
+    <E key="player_rng_items | $damage_projectile" value="9" >
     </E>
-    <E key="player_rng_items | $damage_slice" value="2" >
+    <E key="player_rng_items | $damage_slice" value="3" >
     </E>
     <E key="playerghost | $damage_projectile" value="1" >
+    </E>
+    <E key="shotgunner_weak | $damage_projectile" value="2" >
     </E>
     <E key="slimeshooter_weak | $damage_explosion" value="1" >
     </E>
@@ -64,13 +66,13 @@
     </E>
     <E key="giantshooter_weak" value="2" >
     </E>
-    <E key="longleg" value="17" >
+    <E key="longleg" value="19" >
     </E>
-    <E key="mine" value="1" >
+    <E key="mine" value="5" >
     </E>
     <E key="miner_fire" value="4" >
     </E>
-    <E key="miner_weak" value="34" >
+    <E key="miner_weak" value="35" >
     </E>
     <E key="miniblob" value="2" >
     </E>
@@ -82,7 +84,7 @@
     </E>
     <E key="sheep_fly" value="1" >
     </E>
-    <E key="shotgunner_weak" value="17" >
+    <E key="shotgunner_weak" value="19" >
     </E>
     <E key="slime" value="1" >
     </E>
@@ -90,13 +92,13 @@
     </E>
     <E key="slimeshooter_nontoxic" value="1" >
     </E>
-    <E key="slimeshooter_weak" value="11" >
+    <E key="slimeshooter_weak" value="16" >
     </E>
     <E key="tnt" value="4" >
     </E>
     <E key="zombie" value="9" >
     </E>
-    <E key="zombie_weak" value="46" >
+    <E key="zombie_weak" value="52" >
     </E>
   </kill_map>
 </Stats>

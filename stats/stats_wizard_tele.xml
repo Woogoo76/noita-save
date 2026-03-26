@@ -1,14 +1,14 @@
-<Stats deaths="189" kills="148" player_kills="1" player_projectile_count="0" >
+<Stats deaths="216" kills="175" player_kills="1" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="27" >
+    <E key="NULL | $damage_drowning" value="29" >
     </E>
     <E key="NULL | $damage_electricity" value="3" >
     </E>
-    <E key="NULL | $damage_explosion" value="65" >
+    <E key="NULL | $damage_explosion" value="77" >
     </E>
-    <E key="NULL | $damage_fire" value="12" >
+    <E key="NULL | $damage_fire" value="14" >
     </E>
-    <E key="NULL | $damage_physicshit" value="1" >
+    <E key="NULL | $damage_physicshit" value="2" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
@@ -18,7 +18,7 @@
     </E>
     <E key="NULL | damage from material: lava" value="4" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="12" >
+    <E key="NULL | damage from material: toxic rock" value="14" >
     </E>
     <E key="acidshooter | $damage_projectile" value="1" >
     </E>
@@ -28,9 +28,11 @@
     </E>
     <E key="firebug | $damage_melee" value="1" >
     </E>
+    <E key="fly | $damage_melee" value="1" >
+    </E>
     <E key="longleg | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_drill" value="1" >
+    <E key="player | $damage_drill" value="2" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
@@ -40,7 +42,7 @@
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="22" >
+    <E key="player | $damage_projectile" value="23" >
     </E>
     <E key="player | $damage_slice" value="3" >
     </E>
@@ -48,7 +50,7 @@
     </E>
     <E key="player_rng_items | $damage_ice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="4" >
+    <E key="player_rng_items | $damage_projectile" value="8" >
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
@@ -59,6 +61,8 @@
     <E key="shotgunner | $damage_projectile" value="2" >
     </E>
     <E key="wizard_tele | $damage_explosion" value="1" >
+    </E>
+    <E key="wizard_tele | $damage_fire" value="1" >
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
@@ -90,7 +94,7 @@
     </E>
     <E key="potion" value="1" >
     </E>
-    <E key="rat" value="99" >
+    <E key="rat" value="122" >
     </E>
     <E key="scorpion" value="1" >
     </E>
@@ -102,9 +106,9 @@
     </E>
     <E key="tentacler_small" value="1" >
     </E>
-    <E key="wizard_tele" value="1" >
+    <E key="wizard_tele" value="2" >
     </E>
-    <E key="zombie" value="4" >
+    <E key="zombie" value="7" >
     </E>
   </kill_map>
 </Stats>

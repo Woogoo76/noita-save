@@ -1,12 +1,12 @@
-<Stats deaths="254" kills="20" player_kills="0" player_projectile_count="0" >
+<Stats deaths="273" kills="20" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="8" >
+    <E key="NULL | $damage_drowning" value="9" >
     </E>
-    <E key="NULL | $damage_explosion" value="101" >
+    <E key="NULL | $damage_explosion" value="107" >
     </E>
-    <E key="NULL | $damage_physicshit" value="16" >
+    <E key="NULL | $damage_physicshit" value="17" >
     </E>
-    <E key="NULL | damage from material: Water" value="20" >
+    <E key="NULL | damage from material: Water" value="21" >
     </E>
     <E key="NULL | damage from material: acid" value="2" >
     </E>
@@ -22,7 +22,7 @@
     </E>
     <E key="miner | $damage_explosion" value="3" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="2" >
+    <E key="miner_weak | $damage_explosion" value="3" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
@@ -32,7 +32,7 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="61" >
+    <E key="player | $damage_projectile" value="69" >
     </E>
     <E key="player | $damage_slice" value="12" >
     </E>
@@ -40,7 +40,7 @@
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
-    <E key="shotgunner | $damage_projectile" value="3" >
+    <E key="shotgunner | $damage_projectile" value="4" >
     </E>
     <E key="slimeshooter | $damage_explosion" value="1" >
     </E>

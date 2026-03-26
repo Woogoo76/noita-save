@@ -1,0 +1,48 @@
+<Stats deaths="1" kills="74" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | damage from material: acid" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="1" >
+    </E>
+    <E key="acidshot" value="4" >
+    </E>
+    <E key="bat" value="1" >
+    </E>
+    <E key="firebug" value="1" >
+    </E>
+    <E key="frog" value="4" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="goblin_bomb" value="1" >
+    </E>
+    <E key="longleg" value="20" >
+    </E>
+    <E key="mine" value="1" >
+    </E>
+    <E key="miner" value="3" >
+    </E>
+    <E key="miner_fire" value="1" >
+    </E>
+    <E key="miner_weak" value="9" >
+    </E>
+    <E key="miniblob" value="1" >
+    </E>
+    <E key="rat" value="3" >
+    </E>
+    <E key="shotgunner" value="3" >
+    </E>
+    <E key="shotgunner_weak" value="4" >
+    </E>
+    <E key="slimeshooter_weak" value="2" >
+    </E>
+    <E key="tentacler_small" value="4" >
+    </E>
+    <E key="zombie" value="1" >
+    </E>
+    <E key="zombie_weak" value="9" >
+    </E>
+  </kill_map>
+</Stats>

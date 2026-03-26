@@ -1,16 +1,16 @@
-<Stats deaths="111" kills="38" player_kills="1" player_projectile_count="0" >
+<Stats deaths="132" kills="45" player_kills="1" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="2" >
+    <E key="NULL | $damage_drowning" value="3" >
     </E>
     <E key="NULL | $damage_electricity" value="5" >
     </E>
-    <E key="NULL | $damage_explosion" value="38" >
+    <E key="NULL | $damage_explosion" value="44" >
     </E>
-    <E key="NULL | $damage_fire" value="7" >
+    <E key="NULL | $damage_fire" value="8" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="6" >
+    <E key="NULL | damage from material: toxic rock" value="7" >
     </E>
-    <E key="ant | $damage_melee" value="3" >
+    <E key="ant | $damage_melee" value="4" >
     </E>
     <E key="contact_damage | $damage_curse" value="1" >
     </E>
@@ -24,31 +24,39 @@
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="27" >
+    <E key="player | $damage_projectile" value="31" >
     </E>
     <E key="player | $damage_slice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="2" >
+    <E key="player_rng_items | $damage_projectile" value="6" >
     </E>
-    <E key="player_rng_items | $damage_slice" value="1" >
+    <E key="player_rng_items | $damage_slice" value="2" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="1" >
     </E>
     <E key="roboguard | $damage_explosion" value="1" >
     </E>
     <E key="shotgunner | $damage_projectile" value="2" >
     </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
+    </E>
     <E key="worm | worm bite" value="1" >
     </E>
   </death_map>
   <kill_map>
-    <E key="frog" value="13" >
+    <E key="blob" value="2" >
+    </E>
+    <E key="frog" value="14" >
     </E>
     <E key="frog_big" value="1" >
     </E>
     <E key="miner_weak" value="3" >
     </E>
+    <E key="miniblob" value="2" >
+    </E>
     <E key="player" value="1" >
     </E>
-    <E key="rat" value="8" >
+    <E key="rat" value="10" >
     </E>
     <E key="shotgunner" value="1" >
     </E>

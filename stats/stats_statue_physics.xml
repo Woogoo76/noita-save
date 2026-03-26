@@ -1,6 +1,6 @@
-<Stats deaths="9" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="11" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | physics body damaged" value="7" >
+    <E key="NULL | physics body damaged" value="9" >
     </E>
     <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
     </E>

@@ -1,20 +1,20 @@
-<Stats deaths="128" kills="16" player_kills="0" player_projectile_count="0" >
+<Stats deaths="156" kills="20" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="4" >
+    <E key="NULL | $damage_drowning" value="6" >
     </E>
     <E key="NULL | $damage_electricity" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="34" >
+    <E key="NULL | $damage_explosion" value="39" >
     </E>
-    <E key="NULL | $damage_fire" value="3" >
+    <E key="NULL | $damage_fire" value="5" >
     </E>
     <E key="NULL | $damage_physicshit" value="2" >
     </E>
     <E key="NULL | damage from material: acid" value="2" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="8" >
+    <E key="NULL | damage from material: toxic rock" value="9" >
     </E>
-    <E key="orb_laseremitter | $damage_plasmabeam" value="2" >
+    <E key="orb_laseremitter | $damage_plasmabeam" value="3" >
     </E>
     <E key="player | $damage_drill" value="2" >
     </E>
@@ -28,22 +28,26 @@
     </E>
     <E key="player | $damage_plasmabeam" value="3" >
     </E>
-    <E key="player | $damage_projectile" value="43" >
+    <E key="player | $damage_projectile" value="54" >
     </E>
     <E key="player | $damage_slice" value="3" >
     </E>
     <E key="player_rng_items | $damage_ice" value="1" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="7" >
+    <E key="player_rng_items | $damage_projectile" value="12" >
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
     <E key="slimeshooter | $damage_explosion" value="1" >
     </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
+    </E>
     <E key="thundermage | $damage_explosion" value="2" >
     </E>
   </death_map>
   <kill_map>
+    <E key="bat" value="1" >
+    </E>
     <E key="blob" value="2" >
     </E>
     <E key="fungus" value="1" >
@@ -54,7 +58,9 @@
     </E>
     <E key="rat" value="1" >
     </E>
-    <E key="zombie" value="1" >
+    <E key="tentacler_small" value="2" >
+    </E>
+    <E key="zombie" value="2" >
     </E>
   </kill_map>
 </Stats>

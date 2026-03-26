@@ -1,8 +1,8 @@
-<Stats deaths="113" kills="6" player_kills="0" player_projectile_count="0" >
+<Stats deaths="125" kills="6" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="4" >
     </E>
-    <E key="NULL | $damage_explosion" value="20" >
+    <E key="NULL | $damage_explosion" value="23" >
     </E>
     <E key="NULL | $damage_fire" value="19" >
     </E>
@@ -10,21 +10,25 @@
     </E>
     <E key="firemage_weak | $damage_explosion" value="2" >
     </E>
+    <E key="firemage_weak | $damage_melee" value="1" >
+    </E>
     <E key="miner_weak | $damage_explosion" value="8" >
     </E>
     <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="1" >
     </E>
     <E key="player | $damage_electricity" value="2" >
     </E>
-    <E key="player | $damage_explosion" value="10" >
+    <E key="player | $damage_explosion" value="11" >
     </E>
-    <E key="player | $damage_projectile" value="34" >
+    <E key="player | $damage_projectile" value="38" >
     </E>
     <E key="player | $damage_slice" value="5" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="2" >
+    <E key="player_rng_items | $damage_projectile" value="3" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="2" >
+    <E key="shotgunner_weak | $damage_projectile" value="3" >
+    </E>
+    <E key="worm | worm bite" value="1" >
     </E>
   </death_map>
   <kill_map>

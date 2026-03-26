@@ -1,4 +1,4 @@
-<Stats deaths="46" kills="20" player_kills="0" player_projectile_count="0" >
+<Stats deaths="62" kills="21" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
@@ -8,23 +8,27 @@
     </E>
     <E key="NULL | $damage_physicshit" value="1" >
     </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
     <E key="crystal_physics | $damage_projectile" value="1" >
     </E>
     <E key="enlightened_alchemist | $damage_explosion" value="3" >
     </E>
     <E key="enlightened_alchemist | $damage_projectile" value="1" >
     </E>
-    <E key="lasergun | $damage_projectile" value="2" >
+    <E key="lasergun | $damage_projectile" value="6" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="4" >
     </E>
     <E key="orb_laseremitter_four | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="20" >
+    <E key="player | $damage_projectile" value="21" >
     </E>
-    <E key="player | $damage_slice" value="1" >
+    <E key="player | $damage_slice" value="2" >
     </E>
-    <E key="player_rng_items | $damage_explosion" value="1" >
+    <E key="player_rng_items | $damage_explosion" value="2" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="4" >
+    <E key="player_rng_items | $damage_projectile" value="8" >
     </E>
     <E key="sniper | $damage_projectile" value="2" >
     </E>
@@ -33,6 +37,8 @@
   </death_map>
   <kill_map>
     <E key="blob" value="1" >
+    </E>
+    <E key="failed_alchemist_b" value="1" >
     </E>
     <E key="mimic_physics" value="1" >
     </E>

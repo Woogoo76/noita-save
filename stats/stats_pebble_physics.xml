@@ -1,8 +1,8 @@
-<Stats deaths="699" kills="288" player_kills="0" player_projectile_count="0" >
+<Stats deaths="711" kills="294" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="26" >
+    <E key="NULL | $damage_explosion" value="27" >
     </E>
     <E key="NULL | $damage_physicshit" value="11" >
     </E>
@@ -10,7 +10,7 @@
     </E>
     <E key="NULL | damage from material: freezing liquid" value="1" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="128" >
+    <E key="NULL | damage from material: freezing vapour" value="129" >
     </E>
     <E key="NULL | physics body damaged" value="1" >
     </E>
@@ -20,17 +20,17 @@
     </E>
     <E key="icemage | $damage_explosion" value="4" >
     </E>
-    <E key="pebble_physics | $damage_explosion" value="284" >
+    <E key="pebble_physics | $damage_explosion" value="290" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
     <E key="player | $damage_explosion" value="13" >
     </E>
-    <E key="player | $damage_projectile" value="190" >
+    <E key="player | $damage_projectile" value="191" >
     </E>
     <E key="player | $damage_slice" value="3" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="9" >
+    <E key="player_rng_items | $damage_projectile" value="12" >
     </E>
     <E key="scavenger_grenade | $damage_projectile" value="2" >
     </E>
@@ -50,7 +50,7 @@
     </E>
   </death_map>
   <kill_map>
-    <E key="pebble_physics" value="284" >
+    <E key="pebble_physics" value="290" >
     </E>
     <E key="scavenger_grenade" value="2" >
     </E>

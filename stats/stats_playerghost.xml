@@ -1,4 +1,4 @@
-<Stats deaths="38" kills="731" player_kills="5" player_projectile_count="0" >
+<Stats deaths="43" kills="738" player_kills="5" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="1" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="6" >
     </E>
-    <E key="NULL | $damage_physicshit" value="1" >
+    <E key="NULL | $damage_physicshit" value="3" >
     </E>
     <E key="bigbat | $damage_melee" value="1" >
     </E>
@@ -22,11 +22,15 @@
     </E>
     <E key="player | $damage_slice" value="3" >
     </E>
-    <E key="player_rng_items | $damage_explosion" value="1" >
+    <E key="player_rng_items | $damage_explosion" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="1" >
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
     <E key="scavenger_clusterbomb | $damage_projectile" value="1" >
+    </E>
+    <E key="sniper | $damage_projectile" value="1" >
     </E>
     <E key="tank | $damage_projectile" value="1" >
     </E>
@@ -36,7 +40,7 @@
   <kill_map>
     <E key="ant" value="1" >
     </E>
-    <E key="bat" value="11" >
+    <E key="bat" value="12" >
     </E>
     <E key="bigfirebug" value="2" >
     </E>
@@ -51,6 +55,8 @@
     <E key="fly" value="5" >
     </E>
     <E key="frog" value="5" >
+    </E>
+    <E key="frog_big" value="1" >
     </E>
     <E key="fungus" value="1" >
     </E>
@@ -76,9 +82,9 @@
     </E>
     <E key="potion" value="1" >
     </E>
-    <E key="rat" value="16" >
+    <E key="rat" value="18" >
     </E>
-    <E key="scavenger_grenade" value="1" >
+    <E key="scavenger_grenade" value="2" >
     </E>
     <E key="scavenger_smg" value="2" >
     </E>
@@ -96,7 +102,7 @@
     </E>
     <E key="tnt" value="1" >
     </E>
-    <E key="zombie" value="4" >
+    <E key="zombie" value="6" >
     </E>
     <E key="zombie_weak" value="12" >
     </E>
